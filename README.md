@@ -34,3 +34,7 @@ cd android && ./gradlew assembleDebug
 
 ## Estrutura
 `src/pages` telas · `src/components` componentes · `src/services` Supabase e recursos nativos · `src/contexts` auth e toasts · `supabase/schema.sql` banco/RLS/Storage · `scripts/patch-android.mjs` permissões Android.
+<img width="719" height="1600" alt="1000141880" src="https://github.com/user-attachments/assets/40249f5a-4daa-447f-8492-0bacea88a436" />
+<img width="719" height="1600" alt="1000141878" src="https://github.com/user-attachments/assets/62c2f0cd-e423-4955-8774-7d46de4faa62" />
+<img width="719" height="1600" alt="1000141879" src="https://github.com/user-attachments/assets/26d8c4a8-3e57-42e7-a1b4-e0eabfd73746" />
+
