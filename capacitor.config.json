@@ -1,0 +1,6 @@
+{
+  "appId": "com.patrimoniofix.ti",
+  "appName": "PatrimônioFix TI",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}
